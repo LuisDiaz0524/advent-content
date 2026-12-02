@@ -1,7 +1,25 @@
 [
-  {"day": 1, "type": "photo", "title": "¿Te acuerdas de esta foto?", "message": "Yo sí, y la miro más de lo que admito. Empieza diciembre y quise empezarlo contigo: 31 días, 31 sorpresas. Ábrela cada día, que no vale adelantarse. ", "asset": "assets/photos/01.jpg"},
-  {"day": 2, "type": "song", "title": "Día 2", "message": "Mensaje del día 2"},
-  {"day": 3, "type": "text", "title": "Día 3", "message": "Mensaje del día 3"},
+  {
+    "day": 1,
+    "type": "photo",
+    "title": "¿Te acuerdas de esta foto?",
+    "message": "Yo sí, y la miro más de lo que admito. Empieza diciembre y quise empezarlo contigo: 31 días, 31 sorpresas. Ábrela cada día, que no vale adelantarse.",
+    "asset": "assets/photos/01.jpg"
+  },
+  {
+    "day": 2,
+    "type": "song",
+    "title": "Tu banda sonora",
+    "message": "Así suena mi cabeza cuando te veo ❤️",
+    "url": "https://open.spotify.com/intl-es/track/07q0QVgO56EorrSGHC48y3?si=2a4bffa28fda434b"
+  },
+  {
+    "day": 3,
+    "type": "audio",
+    "title": "El farolito que guardaba sueños",
+    "message": "Había una vez, en lo alto de una colina donde el cielo de diciembre siempre parecía recién pintado de azul profundo, un pequeño farolito de cristal tibio. Mientras todas las estrellas competían por brillar más fuerte, él tenía una tarea distinta: recoger el cansancio del día de una sola persona en el mundo y transformarlo en calma.\n\nCada noche, cuando ella cerraba los ojos después de un día largo, el farolito bajaba despacio hasta la ventana de su cuarto. Con su luz suave, iba guardando uno a uno los pensamientos pesados, las prisas y el ruido del mundo, dejando en su lugar un silencio tibio, como una cobija recién salida del sol.\n\n—Descansa —susurraba la luz contra el cristal—, que todo lo que hoy pesó, mañana será más ligero. Yo me quedo aquí cuidando tus sueños hasta que despiertes.\n\nY así, protegida por esa luz tranquila y por alguien que la piensa incluso a la distancia, ella se quedaba dormida sabiendo que, pasara lo que pasara al día siguiente, nunca iba a caminar sola.",
+    "asset": "assets/audio/03.mp3"
+  },
   {"day": 4, "type": "text", "title": "Día 4", "message": "Mensaje del día 4"},
   {"day": 5, "type": "text", "title": "Día 5", "message": "Mensaje del día 5"},
   {"day": 6, "type": "text", "title": "Día 6", "message": "Mensaje del día 6"},
