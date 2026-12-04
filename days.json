@@ -20,7 +20,18 @@
     "message": "Había una vez, en lo alto de una colina donde el cielo de diciembre siempre parecía recién pintado de azul profundo, un pequeño farolito de cristal tibio. Mientras todas las estrellas competían por brillar más fuerte, él tenía una tarea distinta: recoger el cansancio del día de una sola persona en el mundo y transformarlo en calma.\n\nCada noche, cuando ella cerraba los ojos después de un día largo, el farolito bajaba despacio hasta la ventana de su cuarto. Con su luz suave, iba guardando uno a uno los pensamientos pesados, las prisas y el ruido del mundo, dejando en su lugar un silencio tibio, como una cobija recién salida del sol.\n\n—Descansa —susurraba la luz contra el cristal—, que todo lo que hoy pesó, mañana será más ligero. Yo me quedo aquí cuidando tus sueños hasta que despiertes.\n\nY así, protegida por esa luz tranquila y por alguien que la piensa incluso a la distancia, ella se quedaba dormida sabiendo que, pasara lo que pasara al día siguiente, nunca iba a caminar sola.",
     "asset": "assets/audio/03.mp3"
   },
-  {"day": 4, "type": "text", "title": "Día 4", "message": "Mensaje del día 4"},
+  {
+    "day": 4,
+    "type": "text",
+    "title": "🎟️ Vale oficial por...",
+    "message": "Una salida sin prisas donde tú eliges qué comemos, qué vemos o a dónde vamos, y yo me encargo de todo lo demás.\n\nTómale captura a esta pantalla para canjearlo cuando quieras (no caduca y aplica cualquier día de la semana) ❤️"
+  }
+  {
+    "day": 4,
+    "type": "text",
+    "title": "🎟️ Vale oficial por...",
+    "message": "Una salida sin prisas donde tú eliges qué comemos, qué vemos o a dónde vamos, y yo me encargo de todo lo demás.\n\nTómale captura a esta pantalla para canjearlo cuando quieras (no caduca y aplica cualquier día de la semana) ❤️"
+  },
   {"day": 5, "type": "text", "title": "Día 5", "message": "Mensaje del día 5"},
   {"day": 6, "type": "text", "title": "Día 6", "message": "Mensaje del día 6"},
   {"day": 7, "type": "text", "title": "Día 7", "message": "Mensaje del día 7"},
