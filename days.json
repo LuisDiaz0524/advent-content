@@ -32,7 +32,13 @@
     "title": "Cinco de diciembre",
     "message": "No hicieron falta luces en las calles\nni un calendario marcando la estación\npara saber que contigo empieza\nmi parte favorita del año.\n\nMe gusta cómo existes sin hacer ruido,\ncómo una plática cualquiera contigo\nme acomoda el día entero,\ny cómo hasta en la distancia\nsigues siendo el primer pensamiento\ncuando despierto y cuando cierro los ojos.\n\nHoy es cinco de diciembre,\nquedan veintiséis casillas por abrir,\npero la suerte mía ya está completa\ndesde el día en que llegaste tú. ❤️"
   },
-  {"day": 6, "type": "text", "title": "Día 6", "message": "Mensaje del día 6"},
+  {
+    "day": 6,
+    "type": "song",
+    "title": "Torna a casa — Måneskin",
+    "message": "«Camminando per la via, ho perso la mia vita / E non so dove sia, ma so che sei mia...»\n(Caminando por la calle perdí mi vida, y no sé dónde esté, pero sé que eres mía).\n\nEsta canción tiene toda la intensidad con la que te pienso. No importa qué tan largo sea el día o qué tan lejos estemos: siempre quiero ser el lugar al que quieras volver. ❤️",
+    "url": "https://open.spotify.com/track/359065583010150039"
+  },
   {"day": 7, "type": "text", "title": "Día 7", "message": "Mensaje del día 7"},
   {"day": 8, "type": "text", "title": "Día 8", "message": "Mensaje del día 8"},
   {"day": 9, "type": "text", "title": "Día 9", "message": "Mensaje del día 9"},
