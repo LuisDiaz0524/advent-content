@@ -39,7 +39,12 @@
     "message": "«Camminando per la via, ho perso la mia vita / E non so dove sia, ma so che sei mia...»\n(Caminando por la calle perdí mi vida, y no sé dónde esté, pero sé que eres mía).\n\nEsta canción tiene toda la intensidad con la que te pienso. No importa qué tan largo sea el día o qué tan lejos estemos: siempre quiero ser el lugar al que quieras volver. ❤️",
     "url": "https://open.spotify.com/track/359065583010150039"
   },
-  {"day": 7, "type": "text", "title": "Día 7", "message": "Mensaje del día 7"},
+  {
+    "day": 7,
+    "type": "text",
+    "title": "🔐 Mensaje cifrado · Nivel 1",
+    "message": "Hoy no te dejo el mensaje servido; tienes que desbloquearlo:\n\n«E_  _L  M_J_R  R_G_L_  D_  M_  2026  _R_S  T_»\n\nPista: Completa las vocales que faltan y mándame la frase exacta por WhatsApp antes de que acabe el lunes.\n\nRecompensa al lograrlo: Un antojo dulce llevado directo hasta donde estés (o en nuestra próxima salida) 🍫❤️"
+  }
   {"day": 8, "type": "text", "title": "Día 8", "message": "Mensaje del día 8"},
   {"day": 9, "type": "text", "title": "Día 9", "message": "Mensaje del día 9"},
   {"day": 10, "type": "text", "title": "Día 10", "message": "Mensaje del día 10"},
