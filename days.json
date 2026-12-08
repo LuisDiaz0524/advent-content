@@ -45,23 +45,53 @@
     "title": "🔐 Mensaje cifrado · Nivel 1",
     "message": "Hoy no te dejo el mensaje servido; tienes que desbloquearlo:\n\n«E_  _L  M_J_R  R_G_L_  D_  M_  2026  _R_S  T_»\n\nPista: Completa las vocales que faltan y mándame la frase exacta por WhatsApp antes de que acabe el lunes.\n\nRecompensa al lograrlo: Un antojo dulce llevado directo hasta donde estés (o en nuestra próxima salida) 🍫❤️"
   },
-  {"day": 8, "type": "text", "title": "Día 8", "message": "Mensaje del día 8"},
+  {
+    "day": 8,
+    "type": "photo",
+    "title": "Mi cara cuando estoy contigo, amor",
+    "message": "No hace falta gran cosa para pasarla bien cuando estás ahí. Me encanta esta foto porque se nota lo tranquilo y feliz que me siento cada vez que salimos. Gracias por ser mi lugar favorito.",
+    "asset": "assets/photos/02.jpg"
+  },
   {"day": 9, "type": "text", "title": "Día 9", "message": "Mensaje del día 9"},
   {"day": 10, "type": "text", "title": "Día 10", "message": "Mensaje del día 10"},
   {"day": 11, "type": "text", "title": "Día 11", "message": "Mensaje del día 11"},
-  {"day": 12, "type": "text", "title": "Día 12", "message": "Mensaje del día 12"},
+  {
+    "day": 12,
+    "type": "photo",
+    "title": "Sin darme cuenta",
+    "message": "No sé en qué momento te volviste\nmi costumbre más bonita, amor,\npero hoy basta verte un ratito\npara que se me arregle el día entero.\n\nContigo hasta la salida más simple\nse siente como suerte. ❤️",
+    "asset": "assets/photos/03.jpg"
+  },
   {"day": 13, "type": "text", "title": "Día 13", "message": "Mensaje del día 13"},
   {"day": 14, "type": "text", "title": "Día 14", "message": "Mensaje del día 14"},
   {"day": 15, "type": "text", "title": "Día 15", "message": "Mensaje del día 15"},
   {"day": 16, "type": "text", "title": "Día 16", "message": "Mensaje del día 16"},
   {"day": 17, "type": "text", "title": "Día 17", "message": "Mensaje del día 17"},
-  {"day": 18, "type": "text", "title": "Día 18", "message": "Mensaje del día 18"},
+  {
+    "day": 18,
+    "type": "photo",
+    "title": "🎟️ Vale oficial por una salida",
+    "message": "Aunque me toque aguantar otra cajera pedante en el BK por ir a preguntar por Snoopy 😂, por ti voy a donde sea, amor.\n\nEste vale es oficial: tú eliges qué comemos y a dónde vamos la próxima vez que nos veamos. Tómale captura para cobrarlo ❤️",
+    "asset": "assets/photos/04.jpg"
+  },
   {"day": 19, "type": "text", "title": "Día 19", "message": "Mensaje del día 19"},
   {"day": 20, "type": "text", "title": "Día 20", "message": "Mensaje del día 20"},
-  {"day": 21, "type": "text", "title": "Día 21", "message": "Mensaje del día 21"},
+  {
+    "day": 21,
+    "type": "photo",
+    "title": "Por si hoy no te lo dije...",
+    "message": "Me encanta todo de ti, amor: cómo te ríes, cómo le pones ganas a tus cosas y esa forma tan tuya de hacerme sentir bien siempre. Ojalá nunca se te olvide lo mucho que te quiero.",
+    "asset": "assets/photos/05.jpg"
+  },
   {"day": 22, "type": "text", "title": "Día 22", "message": "Mensaje del día 22"},
   {"day": 23, "type": "text", "title": "Día 23", "message": "Mensaje del día 23"},
-  {"day": 24, "type": "text", "title": "Día 24", "message": "Mensaje del día 24"},
+  {
+    "day": 24,
+    "type": "photo",
+    "title": "🎄 Mi mejor regalo de Navidad",
+    "message": "Llegamos al 24, amor. De todas las cosas buenas que me dejó este año, tenerte conmigo sigue siendo la número uno. Feliz Nochebuena, mi vida; gracias por cada momento juntos ❤️",
+    "asset": "assets/photos/06.jpg"
+  },
   {"day": 25, "type": "text", "title": "Día 25", "message": "Mensaje del día 25"},
   {"day": 26, "type": "text", "title": "Día 26", "message": "Mensaje del día 26"},
   {"day": 27, "type": "text", "title": "Día 27", "message": "Mensaje del día 27"},
