@@ -52,7 +52,13 @@
     "message": "No hace falta gran cosa para pasarla bien cuando estás ahí. Me encanta esta foto porque se nota lo tranquilo y feliz que me siento cada vez que salimos. Gracias por ser mi lugar favorito.",
     "asset": "assets/photos/02.jpg"
   },
-  {"day": 9, "type": "text", "title": "Día 9", "message": "Mensaje del día 9"},
+  {
+    "day": 9,
+    "type": "song",
+    "title": "I Wanna Be Yours — Arctic Monkeys",
+    "message": "El regalo de este día no cabe en la pantalla, amor: te lo voy a entregar en persona la próxima vez que nos veamos.\n\nMientras llega ese momento, te dejo esta canción que dice exactamente todo lo que quiero ser para ti ❤️",
+    "url": "https://open.spotify.com/track/5XeFesFbtLpXzIVDNQP22n"
+  },
   {"day": 10, "type": "text", "title": "Día 10", "message": "Mensaje del día 10"},
   {"day": 11, "type": "text", "title": "Día 11", "message": "Mensaje del día 11"},
   {
