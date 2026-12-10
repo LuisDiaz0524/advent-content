@@ -59,7 +59,12 @@
     "message": "El regalo de este día no cabe en la pantalla, amor: te lo voy a entregar en persona la próxima vez que nos veamos.\n\nMientras llega ese momento, te dejo esta canción que dice exactamente todo lo que quiero ser para ti ❤️",
     "url": "https://open.spotify.com/track/5XeFesFbtLpXzIVDNQP22n"
   },
-  {"day": 10, "type": "text", "title": "Día 10", "message": "Mensaje del día 10"},
+  {
+    "day": 10,
+    "type": "text",
+    "title": "3 cosas que me gustan de ti",
+    "message": "1. Cómo me cambias el humor en segundos, incluso cuando vengo cansado del día.\n2. Tu risa (en serio, es mi sonido favorito).\n3. Lo auténtica que eres conmigo siempre.\n\nHoy llevamos 10 días de diciembre y sigo agradeciendo tenerte aquí, amor ❤️"
+  },
   {"day": 11, "type": "text", "title": "Día 11", "message": "Mensaje del día 11"},
   {
     "day": 12,
