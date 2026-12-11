@@ -65,7 +65,12 @@
     "title": "3 cosas que me gustan de ti",
     "message": "1. Cómo me cambias el humor en segundos, incluso cuando vengo cansado del día.\n2. Tu risa (en serio, es mi sonido favorito).\n3. Lo auténtica que eres conmigo siempre.\n\nHoy llevamos 10 días de diciembre y sigo agradeciendo tenerte aquí, amor ❤️"
   },
-  {"day": 11, "type": "text", "title": "Día 11", "message": "Mensaje del día 11"},
+  {
+    "day": 11,
+    "type": "text",
+    "title": "🎲 Verdad o reto · Edición 11 de dic",
+    "message": "Hoy tú eliges cómo jugar, amor. Mándame captura por WhatsApp con tu elección:\n\n• VERDAD: Dime qué fue lo primero que pensaste de mí cuando nos empezamos a hablar.\n• RETO: Mándame una selfie ahorita mismo tal y como estés (sin filtros ni poses 😉).\n\nNo se vale hacer trampa ❤️"
+  },
   {
     "day": 12,
     "type": "photo",
