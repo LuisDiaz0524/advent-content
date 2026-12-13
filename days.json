@@ -78,7 +78,13 @@
     "message": "No sé en qué momento te volviste\nmi costumbre más bonita, amor,\npero hoy basta verte un ratito\npara que se me arregle el día entero.\n\nContigo hasta la salida más simple\nse siente como suerte. ❤️",
     "asset": "assets/photos/03.jpg"
   },
-  {"day": 13, "type": "text", "title": "Día 13", "message": "Mensaje del día 13"},
+  {
+    "day": 13,
+    "type": "song",
+    "title": "Die With A Smile — Lady Gaga & Bruno Mars",
+    "message": "Domingo 13 de diciembre, amor. Te dejo esta canción porque aunque me hagas trampa, si estoy contigo todo lo demás me da igual ❤️\n\nPERO ojo: como dejaste pendiente el reto del día 10, hoy toca pagar castigo. Para redimirte tienes que mandarme por WhatsApp una nota de voz diciéndome qué es lo que más te gusta de mí (y sin hacerte la loca esta vez 👀😂).",
+    "url": "https://open.spotify.com/track/2plbrEY59IikOBgBGLjaoe"
+  },
   {"day": 14, "type": "text", "title": "Día 14", "message": "Mensaje del día 14"},
   {"day": 15, "type": "text", "title": "Día 15", "message": "Mensaje del día 15"},
   {"day": 16, "type": "text", "title": "Día 16", "message": "Mensaje del día 16"},
