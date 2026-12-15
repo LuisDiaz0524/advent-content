@@ -91,7 +91,12 @@
     "title": "📋 Estado de cuenta · Lunes 14",
     "message": "Buenos días, amor. Te informo que el sistema del calendario acaba de emitir alerta roja 🚨:\n\n• Día 10: Pendiente.\n• Día 13: También pendiente.\n\nComo ya se te acumularon dos, queda cancelado el castigo por chat y pasa directo a cobro en persona: la próxima vez que nos veamos me debes un abrazo doble, un beso extra y dejarte hacer cosquillas sin poner peros.\n\nQue tengas un lindo inicio de semana, te amo muuuuchísimo ❤️"
   },
-  {"day": 15, "type": "text", "title": "Día 15", "message": "Mensaje del día 15"},
+  {
+    "day": 15,
+    "type": "text",
+    "title": "🎟️ Vale de mitad de mes",
+    "message": "Hoy que vamos 15 de 31, este vale es para recordarte que no tienes que cargar con todo tú sola, amor.\n\nIncluye: alguien que te escuche sin juzgar, te consienta cuando andes cansada y te saque una sonrisa aunque el día haya estado pesado. Válido hoy y siempre ❤️"
+  },
   {"day": 16, "type": "text", "title": "Día 16", "message": "Mensaje del día 16"},
   {"day": 17, "type": "text", "title": "Día 17", "message": "Mensaje del día 17"},
   {
