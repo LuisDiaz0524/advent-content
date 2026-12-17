@@ -104,7 +104,12 @@
     "message": "Miércoles 16 de diciembre, amor. Esta canción tiene justo esa calma bonita que siento cuando estoy contigo y el mundo de afuera deja de hacer ruido.\n\nOjalá hoy tengas un día tranquilo y bonito; te wiwiiwiwiiwiwiwiwiwiwiiwi ❤️",
     "url": "https://open.spotify.com/track/0yc6Gst2xkRu0eMLeRMGCX"
   },
-  {"day": 17, "type": "text", "title": "Día 17", "message": "Mensaje del día 17"},
+  {
+    "day": 17,
+    "type": "text",
+    "title": "Lo que no siempre digo",
+    "message": "A veces entre prisas y pláticas\nse me pasa decirlo en voz alta,\npero qué bonito es coincidir contigo\nen este diciembre y en los que vengan.\n\nQue si el mundo se pone pesado,\nme basta pensar en tu voz;\ny que aunque el reloj siga corriendo,\nsiempre quiero volver a ti, amor. ❤️"
+  },
   {
     "day": 18,
     "type": "photo",
