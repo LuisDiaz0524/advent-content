@@ -117,7 +117,12 @@
     "message": "No importa si es una salida grande o simplemente pasar el rato contigo, amor: siempre terminas siendo la mejor parte de mi día. Gracias por cada momento juntos ❤️",
     "asset": "assets/photos/04.jpg"
   },
-  {"day": 19, "type": "text", "title": "Día 19", "message": "Mensaje del día 19"},
+  {
+    "day": 19,
+    "type": "text",
+    "title": "🎄 Faltan 5 días para Nochebuena",
+    "message": "Llegó el último fin de semana antes de Navidad, amor. Entre las luces, el frío y las prisas de diciembre, mi parte favorita sigue siendo saber que estoy terminando el año contigo.\n\nOjalá hoy tengas un sábado súper bonito y descansado ❤️"
+  },
   {"day": 20, "type": "text", "title": "Día 20", "message": "Mensaje del día 20"},
   {
     "day": 21,
