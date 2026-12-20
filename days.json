@@ -123,7 +123,13 @@
     "title": "🎄 Faltan 5 días para Nochebuena",
     "message": "Llegó el último fin de semana antes de Navidad, amor. Entre las luces, el frío y las prisas de diciembre, mi parte favorita sigue siendo saber que estoy terminando el año contigo.\n\nOjalá hoy tengas un sábado súper bonito y descansado ❤️"
   },
-  {"day": 20, "type": "text", "title": "Día 20", "message": "Mensaje del día 20"},
+  {
+    "day": 20,
+    "type": "song",
+    "title": "Until I Found You — Stephen Sanchez",
+    "message": "Domingo 20 de diciembre, amor. Te dejo esta canción porque tiene esa vibra bonita y sincera de cuando sabes que encontraste a la persona correcta.\n\nQue tengas un domingo súper lindo, te quiero muchísimo ❤️",
+    "url": "https://open.spotify.com/track/0T5iIrXA4p5GsubkhuBIKV"
+  },
   {
     "day": 21,
     "type": "photo",
