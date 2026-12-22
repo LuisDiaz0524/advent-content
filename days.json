@@ -137,7 +137,12 @@
     "message": "Me encanta todo de ti, amor: cómo te ríes, cómo le pones ganas a tus cosas y esa forma tan tuya de hacerme sentir bien siempre. Ojalá nunca se te olvide lo mucho que te quiero.",
     "asset": "assets/photos/05.jpg"
   },
-  {"day": 22, "type": "text", "title": "Día 22", "message": "Mensaje del día 22"},
+  {
+    "day": 22,
+    "type": "text",
+    "title": "🔍 Detector de cuchurrumines",
+    "message": "Sospecho que ya no estás abriendo tus sorpresas de diciembre 👀\n\nDemuéstrame que me equivoco mandándome una captura de esta pantalla por WhatsApp.\n\n(Si sí la mandas, te debo una hambugesita❤️)"
+  },
   {"day": 23, "type": "text", "title": "Día 23", "message": "Mensaje del día 23"},
   {
     "day": 24,
