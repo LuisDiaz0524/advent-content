@@ -143,7 +143,12 @@
     "title": "🔍 Detector de cuchurrumines",
     "message": "Sospecho que ya no estás abriendo tus sorpresas de diciembre 👀\n\nDemuéstrame que me equivoco mandándome una captura de esta pantalla por WhatsApp.\n\n(Si sí la mandas, te debo una hambugesita❤️)"
   },
-  {"day": 23, "type": "text", "title": "Día 23", "message": "Mensaje del día 23"},
+  {
+    "day": 23,
+    "type": "text",
+    "title": "23 de diciembre · Ya casi 🎄",
+    "message": "No sé si te diste cuenta, amor, pero ya casi llegamos a la meta de este calendario. Gracias por acompañarme este diciembre y por cada momento bonito que hemos compartido.\n\nQue tengas un lindo miércoles, te quiero muchísimo ❤️"
+  },
   {
     "day": 24,
     "type": "photo",
