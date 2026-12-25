@@ -156,7 +156,13 @@
     "message": "Llegamos al 24, amor. De todas las cosas buenas que me dejó este año, tenerte conmigo sigue siendo la número uno. Feliz Nochebuena, mi vida; gracias por cada momento juntos ❤️",
     "asset": "assets/photos/06.jpg"
   },
-  {"day": 25, "type": "text", "title": "Día 25", "message": "Mensaje del día 25"},
+    {
+    "day": 25,
+    "type": "text",
+    "title": "✨ Veinticinco de diciembre",
+    "message": "Hoy que ya pasó la Nochebuena\ny empieza tranquilo el día de Navidad,\nme dio por repasar todo este año\ny en cada recuerdo bonito estás tú.\n\nEn las salidas sin tanto plan,\nen los mensajes antes de dormir,\nen los chistes que solo nosotros entendemos\ny en las ganas constantes de verte llegar.\n\nA veces diciembre pasa volando\nentre prisas, fechas y pendientes,\npero abrir cada día contigo\nme recordó lo que de verdad importa.\n\nOjalá hoy la pases rodeada de paz,\ncon tu familia, riendo y descansando,\nsabiendo que aquí tienes a alguien\nque te piensa con todo el corazón.\n\nFeliz Navidad, amor.\nQuedan seis días en este calendario,\npero contigo quiero seguir contando\nmuchos diciembres más. ❤️"
+  },
+
   {"day": 26, "type": "text", "title": "Día 26", "message": "Mensaje del día 26"},
   {"day": 27, "type": "text", "title": "Día 27", "message": "Mensaje del día 27"},
   {"day": 28, "type": "text", "title": "Día 28", "message": "Mensaje del día 28"},
