@@ -169,7 +169,12 @@
     "title": "Ya casi cerramos el año ✨",
     "message": "Pasó Navidad y ahora entramos en los últimos días de diciembre, amor. Espero que hoy tengas un sábado tranquilo, descanses bastante y que nunca se te olvide lo mucho que te wiwiwiwiwi ❤️\n\nFaltan solo cinco casillas más para terminar este calendario ❤️"
   },
-  {"day": 27, "type": "text", "title": "Día 27", "message": "Mensaje del día 27"},
+  {
+    "day": 27,
+    "type": "text",
+    "title": "🎯 Top 3 del 2026",
+    "message": "Como es el último domingo del año, te toca un reto rápido por WhatsApp, amor:\n\nMándame 3 cosas que sí o sí quieres hacer conmigo en el 2027 (una salida, un viaje, una comida, lo que tú quieras).\n\nPrometo anotarlas todas para irlas cumpliendo ❤️"
+  },
   {"day": 28, "type": "text", "title": "Día 28", "message": "Mensaje del día 28"},
   {"day": 29, "type": "text", "title": "Día 29", "message": "Mensaje del día 29"},
   {"day": 30, "type": "text", "title": "Día 30", "message": "Mensaje del día 30"},
