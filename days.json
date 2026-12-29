@@ -181,7 +181,12 @@
     "title": "🤡 ¡Inocente palomita!",
     "message": "Por ser 28 de diciembre te iba a decir que ya me había olvidado de poner sorpresa hoy... pero obvio es mentira, amor 😂\n\nYa solo quedan 3 días para cerrar este calendario y todavía te sigo amando como no te imaginas. Que tengas un lindo inicio de semana ❤️"
   },
-  {"day": 29, "type": "text", "title": "Día 29", "message": "Mensaje del día 29"},
+  {
+    "day": 29,
+    "type": "text",
+    "title": "Cosas que se me olvidó decirte",
+    "message": "Ahora que ya casi se acaba esto, te suelto tres cosas que no había puesto en ninguna casilla:\n\n1. Cuando te pusiste a adelantar la fecha del teléfono me dio un montón de risa (por eso te puse el mensaje la alerta).\n2. Hacer esta app para ti fue de mis partes favoritas de todo diciembre.\n3. Aunque a veces no me dé cuenta, me gusta un montón compartir hasta las cosas más simples contigo.\n\nSolo eso, amor. Que tengas un buen martes ❤️"
+  },
   {"day": 30, "type": "text", "title": "Día 30", "message": "Mensaje del día 30"},
   {"day": 31, "type": "text", "title": "Día 31", "message": "Mensaje del día 31"}
 ]
